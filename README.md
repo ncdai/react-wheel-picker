@@ -145,20 +145,6 @@ This project is proudly supported by:
     </tr>
     <tr>
       <td>
-        <a href="https://shadcnstudio.com?utm_source=chanhdai.com&utm_medium=banner&utm_campaign=github">
-          <picture>
-            <source
-              media="(prefers-color-scheme: dark)"
-              srcset="https://assets.chanhdai.com/images/sponsors/shadcnstudio-dark.svg"
-            />
-            <img
-              src="https://assets.chanhdai.com/images/sponsors/shadcnstudio.svg"
-              alt="shadcnstudio.com"
-            />
-          </picture>
-        </a>
-      </td>
-      <td>
         <a href="https://shadcnspace.com">
           <picture>
             <source
@@ -186,8 +172,6 @@ This project is proudly supported by:
           </picture>
         </a>
       </td>
-    </tr>
-    <tr>
       <td>
         <a href="https://reui.io?utm_source=react-wheel-picker">
           <picture>
@@ -202,23 +186,21 @@ This project is proudly supported by:
           </picture>
         </a>
       </td>
-      <td></td>
-      <td></td>
     </tr>
     <tr>
       <td colspan="3"><strong>Silver Sponsors</strong></td>
     </tr>
     <tr>
       <td>
-        <a href="https://shadcncraft.com?atp=ncdai&utm_source=react-wheel-picker">
+        <a href="https://shadcnstudio.com?utm_source=chanhdai.com&utm_medium=banner&utm_campaign=github">
           <picture>
             <source
               media="(prefers-color-scheme: dark)"
-              srcset="https://assets.chanhdai.com/images/sponsors/shadcncraft-dark.svg"
+              srcset="https://assets.chanhdai.com/images/sponsors/shadcnstudio-dark.svg"
             />
             <img
-              src="https://assets.chanhdai.com/images/sponsors/shadcncraft.svg"
-              alt="shadcncraft"
+              src="https://assets.chanhdai.com/images/sponsors/shadcnstudio.svg"
+              alt="shadcnstudio.com"
             />
           </picture>
         </a>

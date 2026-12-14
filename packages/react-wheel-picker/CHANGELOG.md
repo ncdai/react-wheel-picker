@@ -1,5 +1,11 @@
 # @ncdai/react-wheel-picker
 
+## 1.2.4
+
+### Patch Changes
+
+- 64d791b: Simplify README sponsors section and link to the full list on GitHub
+
 ## 1.2.3
 
 ### Patch Changes
